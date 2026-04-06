@@ -1,0 +1,109 @@
+body{
+margin:0;
+overflow:hidden;
+background:#0b0b14;
+color:white;
+font-family:Arial;
+text-align:center;
+}
+
+.container{
+margin-top:60px;
+}
+
+.card{
+background:rgba(255,255,255,0.08);
+padding:20px;
+border-radius:15px;
+width:80%;
+max-width:500px;
+margin:auto;
+}
+
+button{
+padding:12px 20px;
+margin:10px;
+border:none;
+border-radius:10px;
+background:#ff4d6d;
+color:white;
+cursor:pointer;
+transition:0.3s;
+}
+
+button:hover{
+transform:scale(1.1);
+}
+
+.pet{
+width:250px;
+margin:15px;
+cursor:pointer;
+border-radius:15px;
+box-shadow:0 0 20px rgba(255,255,255,0.2);
+}
+
+/* estrellas */
+.star{
+position:absolute;
+width:4px;
+height:4px;
+background:white;
+border-radius:50%;
+pointer-events:none;
+animation:fade 1s forwards;
+}
+
+@keyframes fade{
+to{opacity:0;}
+}
+
+/* lluvia */
+.rain{
+position:fixed;
+width:2px;
+height:15px;
+background:white;
+opacity:0.2;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+to{transform:translateY(100vh);}
+}
+
+/* animación recompensa */
+.reward{
+position:fixed;
+font-size:25px;
+animation:fly 2s forwards;
+pointer-events:none;
+}
+
+@keyframes fly{
+0%{
+transform:translateY(0);
+opacity:1;
+}
+100%{
+transform:translateY(-200px);
+opacity:0;
+}
+}
+.shield{
+font-size:60px;
+background:none;
+border:none;
+cursor:pointer;
+transition:0.3s;
+margin:20px;
+}
+
+.shield:hover{
+transform:scale(1.2) rotate(10deg);
+filter:drop-shadow(0 0 10px #ffffff);
+}
+
+.shield:active{
+transform:scale(0.9);
+}

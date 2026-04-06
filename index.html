@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+<meta charset="UTF-8">
+<title>Un rincón para ti 🌙</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h1>Holaaa 🌙</h1>
+<p>Este es un pequeño lugar para desconectarte un rato</p>
+
+<div class="card">
+
+<button onclick="toggleMusic()">🎵 Música</button>
+
+<p id="mensaje">Presiona para algo maravilloso</p>
+<button onclick="mensaje()">✨ Mensaje</button>
+
+<p>Puntos de recompensa:
+<span id="score">0</span>/100
+</p>
+
+<!-- UNA SOLA IMAGEN -->
+<button class="shield" onclick="sumar()">
+⍟
+</button>
+
+<br><br>
+
+<button onclick="secreto()">🕷️</button>
+
+<p id="hidden" style="display:none">
+Recuerda que tú puedes con todo, sin importar lo que suceda siempre lograrás lo que te propongas 🕷
+</p>
+
+</div>
+</div>
+
+<audio id="music" src="music/rock.mp3" loop preload="auto"></audio>
+
+<script src="script.js"></script>
+
+</body>
+</html>
